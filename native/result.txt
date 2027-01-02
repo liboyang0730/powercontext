@@ -1,0 +1,24 @@
+src/commands.rs bd30ec880f691d90dd06f222dd1d7b5903d4c87201bb4e3f9c99f0fbbd8541a1
+src/connections/session.rs 317bcfcb1ff6f74db3aec4c125404d7b72b54704fc082e91839451914c8bdd9b
+src/transport/api.rs 7be49c5d23aacfbe5d95f27df70eade5a296a564c6b0fe45c5f5813ad88a0366
+Cargo.lock f0c946de09451694687e81f809f933910e9013b0c49025005e9bfb5583838905
+phase identity
+status 0 generation 3
+event begin Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)
+event first HTTP pending
+event cancelled {"code":"stale_context","dispatched":false,"requestId":null}
+event resume
+event done {"hits":[]}
+ 
+requests ['/v1/server-info', '/health/live', '/v1/access/me', '/v1/capabilities', '/v1/connection/identity', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/scope-a', '/v1/connection/identity', '/v1/connection/identity', '/v1/connection/identity', '/v1/memory/search', '/v1/connection/identity']
+queries [{'limit': 10, 'mode': 'fts', 'query': 'rendezvous', 'scope_id': 'scope-a'}]
+phase search
+status 0 generation 3
+event begin Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)
+event first HTTP pending
+event cancelled {"code":"stale_context","dispatched":false,"requestId":null}
+event resume
+event done {"hits":[]}
+ 
+requests ['/v1/server-info', '/health/live', '/v1/access/me', '/v1/capabilities', '/v1/connection/identity', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/scope-a', '/v1/connection/identity', '/v1/connection/identity', '/v1/memory/search', '/v1/connection/identity', '/v1/memory/search', '/v1/connection/identity']
+queries [{'limit': 10, 'mode': 'fts', 'query': 'rendezvous', 'scope_id': 'scope-a'}, {'limit': 10, 'mode': 'fts', 'query': 'rendezvous', 'scope_id': 'scope-a'}]
