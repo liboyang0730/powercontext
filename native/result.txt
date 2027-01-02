@@ -1,0 +1,31 @@
+TopBar cf4fd6c7dadaee6b32194af060c1014c186fa0e317701e18e3af02d74f1b68ca
+src/commands.rs bd30ec880f691d90dd06f222dd1d7b5903d4c87201bb4e3f9c99f0fbbd8541a1
+src/connections/session.rs 317bcfcb1ff6f74db3aec4c125404d7b72b54704fc082e91839451914c8bdd9b
+src/transport/api.rs 7be49c5d23aacfbe5d95f27df70eade5a296a564c6b0fe45c5f5813ad88a0366
+Cargo.lock f0c946de09451694687e81f809f933910e9013b0c49025005e9bfb5583838905
+phase en
+status 0 generation 3
+event begin en synthetic DOM events Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)
+event search focused, first page 50
+event same title / Release teammatch-one / Release teammatch-two
+event composing and keyCode 229 ignored
+event focused Release teammatch-two
+event selected match-two
+event match-two checked
+event done Enter in search selected match-one
+ 
+requests ['/v1/server-info', '/health/live', '/v1/access/me', '/v1/capabilities', '/v1/connection/identity', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/scope-a', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes?limit=50', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes?limit=50&query=Release+team&query_field=title', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/match-two', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes?limit=50', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes?limit=50&query=Release+team&query_field=title', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/match-one', '/v1/connection/identity']
+queries [{'limit': ['50']}, {'limit': ['50'], 'query': ['Release team'], 'query_field': ['title']}, {'limit': ['50']}, {'limit': ['50'], 'query': ['Release team'], 'query_field': ['title']}]
+phase zh
+status 0 generation 3
+event begin zh synthetic DOM events Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)
+event search focused, first page 50
+event same title / 发布小组match-one / 发布小组match-two
+event composing and keyCode 229 ignored
+event focused 发布小组match-two
+event selected match-two
+event match-two checked
+event done Enter in search selected match-one
+ 
+requests ['/v1/server-info', '/v1/access/me', '/health/live', '/v1/capabilities', '/v1/connection/identity', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/scope-a', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes?limit=50', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes?limit=50&query=%E5%8F%91%E5%B8%83%E5%B0%8F%E7%BB%84&query_field=title', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/match-two', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes?limit=50', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes?limit=50&query=%E5%8F%91%E5%B8%83%E5%B0%8F%E7%BB%84&query_field=title', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/match-one', '/v1/connection/identity']
+queries [{'limit': ['50']}, {'limit': ['50'], 'query': ['发布小组'], 'query_field': ['title']}, {'limit': ['50']}, {'limit': ['50'], 'query': ['发布小组'], 'query_field': ['title']}]
