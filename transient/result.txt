@@ -1,0 +1,61 @@
+MemoryWorkspaceContent c0766d4c5acb5e0aa7fa53bff3c42de66b51fe7b6a034738aa9c322f3fa46432
+src/commands.rs bd30ec880f691d90dd06f222dd1d7b5903d4c87201bb4e3f9c99f0fbbd8541a1
+src/connections/session.rs 317bcfcb1ff6f74db3aec4c125404d7b72b54704fc082e91839451914c8bdd9b
+src/transport/api.rs 7be49c5d23aacfbe5d95f27df70eade5a296a564c6b0fe45c5f5813ad88a0366
+Cargo.lock f0c946de09451694687e81f809f933910e9013b0c49025005e9bfb5583838905
+search 1 /v1/memory/search
+search 2 /v1/memory/search
+search 3 /v1/memory/search
+phase search
+status 0 generation 3
+event content MemoriesSearch memoriesAll statusesRecord memoryLoading memories…
+
+event content MemoriesSearch memoriesIn useRecord memorySearching memories…
+
+event content timed out.Review the relevant input, connection or local configuration before explicitly performing the affected operation. Submitted writes are never replayed automatically.Retry
+
+event search The request timed out. focus: INPUT
+event content MemoriesSearch memoriesIn useRecord memorySearching memories…
+
+event content lable. No anonymous retry was attempted.Review credentials and authentication in Connections, then explicitly check the connection. There is no automatic anonymous downgrade.Retry
+
+event search Authentication is temporarily unavailable. focus: SECTION
+event content MemoriesSearch memoriesIn useRecord memorySearching memories…
+
+event content Memories1 resultsSearch memoriesIn useRecord memoryDeployment checklist
+
+event done search focus: SECTION
+ 
+requests ['/v1/server-info', '/v1/access/me', '/health/live', '/v1/capabilities', '/v1/connection/identity', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/scope-a', '/v1/connection/identity', '/v1/connection/identity', '/v1/memory/search', '/v1/connection/identity', '/v1/connection/identity', '/v1/memory/search', '/v1/connection/identity', '/v1/connection/identity', '/v1/memory/search', '/v1/connection/identity']
+queries [{'limit': 10, 'mode': 'fts', 'query': 'release', 'scope_id': 'scope-a'}, {'limit': 10, 'mode': 'fts', 'query': 'release', 'scope_id': 'scope-a'}, {'limit': 10, 'mode': 'fts', 'query': 'release', 'scope_id': 'scope-a'}]
+OK: three identical reads, identity verified on both sides, success
+detail 1 /v1/scopes/scope-a/artifacts/atomic-memory/checklist/revisions/3
+detail 2 /v1/scopes/scope-a/artifacts/atomic-memory/checklist/revisions/3
+detail 3 /v1/scopes/scope-a/artifacts/atomic-memory/checklist/revisions/3
+phase detail
+status 0 generation 3
+event content MemoriesSearch memoriesAll statusesRecord memoryLoading memories…
+
+event content MemoriesSearch memoriesIn useRecord memorySearching memories…
+
+event content Memories1 resultsSearch memoriesIn useRecord memoryDeployment checklist
+
+event content Memories1 resultsSearch memoriesIn useRecord memoryDeployment checklistMemory detailsMemory contentReading memory…Basic informationStatusIn use
+
+event content  input, connection or local configuration before explicitly performing the affected operation. Submitted writes are never replayed automatically.RetryBasic informationStatusIn use
+
+event detail The request timed out. focus: INPUT
+event content Memories1 resultsSearch memoriesIn useRecord memoryDeployment checklistMemory detailsMemory contentReading memory…Basic informationStatusIn use
+
+event content  attempted.Review credentials and authentication in Connections, then explicitly check the connection. There is no automatic anonymous downgrade.RetryBasic informationStatusIn use
+
+event detail Authentication is temporarily unavailable. focus: DIV
+event content Memories1 resultsSearch memoriesIn useRecord memoryDeployment checklistMemory detailsMemory contentReading memory…Basic informationStatusIn use
+
+event content sIn useRecord memoryDeployment checklistMemory detailsMemory contentPython 3.11Copy contentEditForgetMemory sourcesNo sources attachedRevision detailsBasic informationStatusIn use
+
+event done detail focus: DIV
+ 
+requests ['/v1/server-info', '/health/live', '/v1/access/me', '/v1/capabilities', '/v1/connection/identity', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/scope-a', '/v1/connection/identity', '/v1/connection/identity', '/v1/memory/search', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/scope-a/artifacts/atomic-memory/checklist/revisions/3', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/scope-a/artifacts/atomic-memory/checklist/revisions/3', '/v1/connection/identity', '/v1/connection/identity', '/v1/scopes/scope-a/artifacts/atomic-memory/checklist/revisions/3', '/v1/connection/identity']
+queries [{'limit': 10, 'mode': 'fts', 'query': 'release', 'scope_id': 'scope-a'}]
+OK: three identical reads, identity verified on both sides, success
