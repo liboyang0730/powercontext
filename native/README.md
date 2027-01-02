@@ -6,6 +6,8 @@ The harness mounts the PR's unchanged **TopBar** in a hidden, private WKWebView.
 
 The keystrokes are **synthetic DOM events**. The WebView performs focus changes, component event handling, and IPC. The test covers the composition guards for `isComposing` and key code 229. It does not use a hardware keyboard, invoke a system input method or test a real candidate window.
 
+The new case pauses for 500 ms with an unconfirmed Latin fragment, beyond the 180 ms search delay. The fixture rejects any trace containing a partial title. Both composition Escape variants must preserve focus. The subsequent committed title still selects by ID.
+
 ## Replay
 
 Use macOS with Python 3, the Xcode Command Line Tools, Node.js, pnpm and Rust. Install the PR checkout's locked Desktop dependencies and generate its design tokens. From this evidence directory, run the following with the path to the checkout.

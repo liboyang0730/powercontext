@@ -143,6 +143,7 @@ def run(binary, phase):
             assert (
                 "event match-two checked" in out and "event selected match-two" in out
             )
+            assert all(q.get("query") in (None, [title]) for q in queries)
             assert any(
                 q.get("query") == [title] and q.get("query_field") == ["title"]
                 for q in queries

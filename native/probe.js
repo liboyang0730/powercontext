@@ -74,6 +74,29 @@ window.addEventListener("DOMContentLoaded", async () => {
     );
     const input = await open();
     await log("search focused, first page " + items().length);
+    const partial = window.__language === "zh" ? "fa bu" : "rel";
+    input.dispatchEvent(
+      new CompositionEvent("compositionstart", { bubbles: true }),
+    );
+    Object.getOwnPropertyDescriptor(
+      HTMLInputElement.prototype,
+      "value",
+    ).set.call(input, partial);
+    input.dispatchEvent(new Event("input", { bubbles: true }));
+    await sleep(500);
+    key(input, "Escape", { isComposing: true });
+    key(input, "Escape", { keyCode: 229 });
+    await sleep(100);
+    if (
+      document.activeElement !== input ||
+      field() !== input ||
+      window.__selected
+    )
+      throw new Error("composition Escape dismissed the picker");
+    input.dispatchEvent(
+      new CompositionEvent("compositionend", { bubbles: true }),
+    );
+    await log("composition paused for 500ms, both Escape guards kept focus");
     await search(input);
     await log(
       "same title / " +
